@@ -1,0 +1,343 @@
+
+> iak-document-decoder@3.0.0 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: null
+ok 1 - null
+  ---
+  duration_ms: 74.57806
+  type: 'test'
+  ...
+# Subtest: language
+ok 2 - language
+  ---
+  duration_ms: 8.860054
+  type: 'test'
+  ...
+# Subtest: empty
+ok 3 - empty
+  ---
+  duration_ms: 7.590927
+  type: 'test'
+  ...
+# Subtest: consent
+ok 4 - consent
+  ---
+  duration_ms: 4.860662
+  type: 'test'
+  ...
+# Subtest: spoofed image
+ok 5 - spoofed image
+  ---
+  duration_ms: 7.304125
+  type: 'test'
+  ...
+# Subtest: too many images
+ok 6 - too many images
+  ---
+  duration_ms: 6.128537
+  type: 'test'
+  ...
+# Subtest: invalid text
+ok 7 - invalid text
+  ---
+  duration_ms: 6.358897
+  type: 'test'
+  ...
+# Subtest: static assets, security headers, no secret exposure
+ok 8 - static assets, security headers, no secret exposure
+  ---
+  duration_ms: 23.788945
+  type: 'test'
+  ...
+# Subtest: successful text and image; prompt and payload
+ok 9 - successful text and image; prompt and payload
+  ---
+  duration_ms: 21.787798
+  type: 'test'
+  ...
+# Subtest: three pages and Roman Urdu
+ok 10 - three pages and Roman Urdu
+  ---
+  duration_ms: 6.521867
+  type: 'test'
+  ...
+# Subtest: text only
+ok 11 - text only
+  ---
+  duration_ms: 2.834349
+  type: 'test'
+  ...
+# Subtest: image only
+ok 12 - image only
+  ---
+  duration_ms: 2.728642
+  type: 'test'
+  ...
+# Subtest: no key
+ok 13 - no key
+  ---
+  duration_ms: 4.065729
+  type: 'test'
+  ...
+# Subtest: access protection
+ok 14 - access protection
+  ---
+  duration_ms: 7.006433
+  type: 'test'
+  ...
+# Subtest: public mode without token
+ok 15 - public mode without token
+  ---
+  duration_ms: 3.238365
+  type: 'test'
+  ...
+# Subtest: cross origin
+ok 16 - cross origin
+  ---
+  duration_ms: 3.032101
+  type: 'test'
+  ...
+# Subtest: content type and method
+ok 17 - content type and method
+  ---
+  duration_ms: 3.611778
+  type: 'test'
+  ...
+# Subtest: malformed JSON
+ok 18 - malformed JSON
+  ---
+  duration_ms: 2.830443
+  type: 'test'
+  ...
+# Subtest: long text
+ok 19 - long text
+  ---
+  duration_ms: 2.525503
+  type: 'test'
+  ...
+# Subtest: oversize body
+ok 20 - oversize body
+  ---
+  duration_ms: 235.417411
+  type: 'test'
+  ...
+# Subtest: rate limit
+ok 21 - rate limit
+  ---
+  duration_ms: 3.477177
+  type: 'test'
+  ...
+# Subtest: upstream 401
+ok 22 - upstream 401
+  ---
+  duration_ms: 2.07518
+  type: 'test'
+  ...
+# Subtest: upstream 429
+ok 23 - upstream 429
+  ---
+  duration_ms: 1.592167
+  type: 'test'
+  ...
+# Subtest: upstream 500
+ok 24 - upstream 500
+  ---
+  duration_ms: 1.66844
+  type: 'test'
+  ...
+# Subtest: invalid model output
+ok 25 - invalid model output
+  ---
+  duration_ms: 1.585208
+  type: 'test'
+  ...
+# Subtest: truncated model output
+ok 26 - truncated model output
+  ---
+  duration_ms: 1.875195
+  type: 'test'
+  ...
+# Subtest: provider timeout
+ok 27 - provider timeout
+  ---
+  duration_ms: 1.533871
+  type: 'test'
+  ...
+# Subtest: concurrency protection
+ok 28 - concurrency protection
+  ---
+  duration_ms: 182.887196
+  type: 'test'
+  ...
+# Subtest: high risk with evidence and capped score
+ok 29 - high risk with evidence and capped score
+  ---
+  duration_ms: 5.308055
+  type: 'test'
+  ...
+# Subtest: ordinary notice low is not verified
+ok 30 - ordinary notice low is not verified
+  ---
+  duration_ms: 1.430765
+  type: 'test'
+  ...
+# Subtest: negative safety advice not a credential request
+ok 31 - negative safety advice not a credential request
+  ---
+  duration_ms: 0.212014
+  type: 'test'
+  ...
+# Subtest: Urdu detection and localized action
+ok 32 - Urdu detection and localized action
+  ---
+  duration_ms: 2.964571
+  type: 'test'
+  ...
+# Subtest: Roman Urdu credentials
+ok 33 - Roman Urdu credentials
+  ---
+  duration_ms: 0.178835
+  type: 'test'
+  ...
+# Subtest: URL inspection does not use fetch and strips query/credentials
+ok 34 - URL inspection does not use fetch and strips query/credentials
+  ---
+  duration_ms: 0.409996
+  type: 'test'
+  ...
+# Subtest: mask common identifiers
+ok 35 - mask common identifiers
+  ---
+  duration_ms: 0.109633
+  type: 'test'
+  ...
+# Subtest: blank input unassessed
+ok 36 - blank input unassessed
+  ---
+  duration_ms: 0.140408
+  type: 'test'
+  ...
+# Subtest: AI evidence exact quote enforcement
+ok 37 - AI evidence exact quote enforcement
+  ---
+  duration_ms: 0.547098
+  type: 'test'
+  ...
+# Subtest: local endpoint no API key and zero provider calls
+ok 38 - local endpoint no API key and zero provider calls
+  ---
+  duration_ms: 67.097536
+  type: 'test'
+  ...
+# Subtest: fraud page, scripts, stylesheet, decoder navigation
+ok 39 - fraud page, scripts, stylesheet, decoder navigation
+  ---
+  duration_ms: 19.069019
+  type: 'test'
+  ...
+# Subtest: AI requires consent
+ok 40 - AI requires consent
+  ---
+  duration_ms: 6.089199
+  type: 'test'
+  ...
+# Subtest: local images disallowed
+ok 41 - local images disallowed
+  ---
+  duration_ms: 6.386718
+  type: 'test'
+  ...
+# Subtest: invalid mode rejected
+ok 42 - invalid mode rejected
+  ---
+  duration_ms: 5.29833
+  type: 'test'
+  ...
+# Subtest: AI key missing gracefully returns local text report
+ok 43 - AI key missing gracefully returns local text report
+  ---
+  duration_ms: 4.656752
+  type: 'test'
+  ...
+# Subtest: image with no AI key not scored
+ok 44 - image with no AI key not scored
+  ---
+  duration_ms: 3.148883
+  type: 'test'
+  ...
+# Subtest: AI call uses fixed provider, consent, quote match, no score modification
+ok 45 - AI call uses fixed provider, consent, quote match, no score modification
+  ---
+  duration_ms: 4.24238
+  type: 'test'
+  ...
+# Subtest: image transcription score labeled and source not verified
+ok 46 - image transcription score labeled and source not verified
+  ---
+  duration_ms: 7.407767
+  type: 'test'
+  ...
+# Subtest: mixed input has distinct scores
+ok 47 - mixed input has distinct scores
+  ---
+  duration_ms: 5.058475
+  type: 'test'
+  ...
+# Subtest: bad AI response falls back
+ok 48 - bad AI response falls back
+  ---
+  duration_ms: 3.0655
+  type: 'test'
+  ...
+# Subtest: AI rate limit falls back
+ok 49 - AI rate limit falls back
+  ---
+  duration_ms: 3.585308
+  type: 'test'
+  ...
+# Subtest: access token applies even local
+ok 50 - access token applies even local
+  ---
+  duration_ms: 8.534583
+  type: 'test'
+  ...
+# Subtest: cross-origin and rate limiting
+ok 51 - cross-origin and rate limiting
+  ---
+  duration_ms: 6.860618
+  type: 'test'
+  ...
+# Subtest: explicit arithmetic mismatch, not a fraud conclusion
+ok 52 - explicit arithmetic mismatch, not a fraud conclusion
+  ---
+  duration_ms: 0.383267
+  type: 'test'
+  ...
+# Subtest: credential request alone high risk
+ok 53 - credential request alone high risk
+  ---
+  duration_ms: 0.086187
+  type: 'test'
+  ...
+# Subtest: AI evidence redacts URL credentials and query
+ok 54 - AI evidence redacts URL credentials and query
+  ---
+  duration_ms: 0.080058
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 724.72806
+
+Manual checks: node --check server.js, fraud.js, public/app.js, public/fraud-ui.js.
+Browser integration: attempted original browser test, navigation blocked by Chromium administrator policy (net::ERR_BLOCKED_BY_ADMINISTRATOR). Fraud browser test provided for local execution; browser behavior not verified here.
+Live Groq: not executed; mock provider only.
+Hardware camera, speech and print: not tested.

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="IAK FraudShield helps people recognize warning signs in suspicious messages and payment requests.">
+  <meta name="theme-color" content="#101511">
+  <title>IAK 3.0 | FraudShield</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101511;
+      --panel: #171e19;
+      --line: #2b382f;
+      --text: #f0f4ef;
+      --muted: #a4b0a7;
+      --green: #a6f2b1;
+      --mint: #5bdc9a;
+      --amber: #ffce7a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 75% 4%, #20372a 0, transparent 38%), var(--bg);
+      color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 750; }
+    .mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border: 1px solid #6abf81;
+      border-radius: 13px;
+      color: var(--green);
+      letter-spacing: .04em;
+    }
+    .brand small { display: block; color: var(--muted); font-size: 10px; letter-spacing: .13em; }
+    .nav-note { color: var(--muted); font-size: 13px; }
+    main { padding: 66px 0 52px; }
+    .hero { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 48px; }
+    .eyebrow { color: var(--green); font-size: 12px; font-weight: 750; letter-spacing: .16em; }
+    h1 { max-width: 650px; margin: 15px 0; font-size: clamp(48px, 8vw, 78px); line-height: .99; letter-spacing: -.055em; }
+    h1 em { color: var(--green); font-style: normal; }
+    .lead { max-width: 600px; color: #c0cbc2; font-size: 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 27px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 18px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--panel);
+      color: var(--text);
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .button.primary { border-color: var(--green); background: var(--green); color: #102015; }
+    .button:hover { filter: brightness(1.08); }
+    .shield {
+      display: grid;
+      min-height: 290px;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: linear-gradient(145deg, #1d2b21, #131a15);
+      text-align: center;
+    }
+    .shield svg { width: 150px; color: var(--green); }
+    .shield p { margin: 0 0 26px; color: var(--muted); font-size: 11px; letter-spacing: .15em; }
+    .notice {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      margin: 42px 0 65px;
+      padding: 17px 19px;
+      border: 1px solid #715c33;
+      border-radius: 12px;
+      background: #282317;
+      color: #f1dfb8;
+    }
+    .notice strong { color: var(--amber); }
+    h2 { margin: 0 0 8px; font-size: 32px; letter-spacing: -.03em; }
+    .section-lead { margin: 0 0 22px; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { padding: 21px; border: 1px solid var(--line); border-radius: 13px; background: #151c17; }
+    .card h3 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    #example { margin-top: 60px; }
+    .example-box { padding: 23px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+    .sample-label { color: var(--amber); font-size: 11px; font-weight: 800; letter-spacing: .14em; }
+    .sample-message { margin: 10px 0 18px; padding: 15px; border-left: 3px solid var(--amber); background: #211f19; color: #f5ead2; }
+    #sample-result { margin-top: 18px; }
+    #sample-result[hidden] { display: none; }
+    #sample-result h3 { color: var(--green); }
+    #sample-result li { margin: 7px 0; color: #d3ddd5; }
+    .disclaimer { margin-top: 15px; color: var(--muted); font-size: 13px; }
+    footer { padding: 22px 0 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 12px; }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; gap: 30px; }
+      .shield { min-height: 220px; }
+      .cards { grid-template-columns: 1fr; }
+      main { padding-top: 42px; }
+      .notice { margin: 30px 0 48px; }
+      footer .wrap { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#" aria-label="IAK FraudShield home">
+        <span class="mark">IAK</span>
+        <span>FraudShield<small>FRAUD AWARENESS / 3.0</small></span>
+      </a>
+      <span class="nav-note">Analyze · Verify · Act</span>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div>
+          <p class="eyebrow">IAK INTELLIGENCE / FRAUD AWARENESS</p>
+          <h1 id="headline">Think before<br>you <em>trust.</em></h1>
+          <p class="lead">Learn how to spot suspicious payment requests, scam messages and risky document language—and what to verify before you act.</p>
+          <div class="actions">
+            <a class="button primary" href="#example">Explore a fictional example</a>
+            <a class="button" href="#how-it-helps">How it helps</a>
+          </div>
+        </div>
+        <div class="shield" aria-hidden="true">
+          <div>
+            <svg viewBox="0 0 180 190" fill="none">
+              <path d="M90 10 155 35v52c0 42-26 71-65 93C51 158 25 129 25 87V35L90 10Z" stroke="currentColor" stroke-width="5"/>
+              <path d="m58 91 21 21 44-48" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p>PAUSE · CHECK · CONFIRM</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="notice" role="note">
+        <span aria-hidden="true">!</span>
+        <div><strong>Static preview:</strong> this GitHub Pages site is for demonstration and does not run live AI analysis or send your information anywhere. The full app needs a separately hosted Node.js backend.</div>
+      </aside>
+
+      <section id="how-it-helps" aria-labelledby="how-title">
+        <p class="eyebrow">A SAFER WAY TO THINK</p>
+        <h2 id="how-title">Warning signs are a reason to check.</h2>
+        <p class="section-lead">A warning is not proof of fraud. Verify important claims using a trusted source you find independently.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Unexpected urgency</h3>
+            <p>Pause if a message pressures you to pay or share details immediately.</p>
+          </article>
+          <article class="card">
+            <h3>Requests for secrets</h3>
+            <p>Never share an OTP, password, PIN or recovery code with a caller or message sender.</p>
+          </article>
+          <article class="card">
+            <h3>Unverified payment</h3>
+            <p>Check your own bank or wallet app; a receipt screenshot alone does not confirm payment.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="example" aria-labelledby="example-title">
+        <p class="eyebrow">LEARNING EXAMPLE</p>
+        <h2 id="example-title">Spot the warning signs.</h2>
+        <div class="example-box">
+          <span class="sample-label">FICTIONAL TRAINING MESSAGE</span>
+          <blockquote class="sample-message">“You have won a prize! Pay a processing fee in 30 minutes and send your OTP to confirm.”</blockquote>
+          <button class="button primary" id="show-example" type="button" aria-expanded="false" aria-controls="sample-result">Show example observations</button>
+          <div id="sample-result" hidden>
+            <h3>What to notice</h3>
+            <ul>
+              <li>Urgent deadline intended to rush a decision.</li>
+              <li>Advance payment requested to claim a prize.</li>
+              <li>OTP requested—keep one-time codes private.</li>
+            </ul>
+            <p class="disclaimer">This is a fixed educational example, not a scan of your message and not a finding about any real person or organization.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>IAK 3.0 · FraudShield</span>
+        <span>Warning signs are not proof. Verify independently.</span>
+      </div>
+    </footer>
+  </div>
+  <script>
+    const exampleButton = document.getElementById('show-example');
+    const exampleResult = document.getElementById('sample-result');
+    exampleButton.addEventListener('click', () => {
+      const open = exampleButton.getAttribute('aria-expanded') === 'true';
+      exampleButton.setAttribute('aria-expanded', String(!open));
+      exampleResult.hidden = open;
+      exampleButton.textContent = open ? 'Show example observations' : 'Hide example observations';
+    });
+  </script>
+</body>
+</html>
